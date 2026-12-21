@@ -1,7 +1,7 @@
 # Deficit-Round-Robin-Arbiter-in-Verilog-HDL
 4-requester Deficit Round Robin arbiter in Verilog HDL with byte-level fairness, verified in Icarus Verilog and implemented in Xilinx Vivado.
 
-# Deficit Round Robin (DRR) Arbiter in Verilog HDL
+# Deficit Round Robin Arbiter in Verilog HDL
 
 A 4-requester **Deficit Round Robin arbiter** written in Verilog HDL. It shares one resource between four requesters fairly **in bytes, not in turns**, so a requester cannot grab more bandwidth just by sending bigger packets.
 
