@@ -6,7 +6,7 @@
 A 4-requester **Deficit Round Robin arbiter** written in Verilog HDL. It shares one resource between four requesters fairly **in bytes, not in turns**, so a requester cannot grab more bandwidth just by sending bigger packets.
 
 Verified with Icarus Verilog and GTKWave. Synthesized, implemented and bitstream-generated in Xilinx Vivado with no timing violations.
-
+ 
 ---
 
 ## Table of Contents
